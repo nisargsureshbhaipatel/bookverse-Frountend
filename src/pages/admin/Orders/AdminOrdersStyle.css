@@ -1,0 +1,277 @@
+/* =========================
+   ADMIN ORDERS PAGE STYLING
+   Professional Admin Panel Design
+========================= */
+
+/* -------------------------
+   Main Container & Layout
+------------------------- */
+.admin-orders-container {
+    padding: 1.5rem;
+    background: #f1f5f9;
+    min-height: calc(100vh - 64px);
+}
+
+/* -------------------------
+   Card Component
+------------------------- */
+.admin-orders-card {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+        0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    border: none;
+    overflow: hidden;
+    transition: box-shadow 0.3s ease;
+    padding: 0;
+}
+
+.admin-orders-card:hover {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+        0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.admin-orders-card .card-body {
+    padding: 1.5rem;
+}
+
+/* -------------------------
+   Card Header Section
+------------------------- */
+.admin-orders-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.25rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.admin-orders-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.admin-orders-title::before {
+    content: "";
+    display: inline-block;
+    width: 4px;
+    height: 28px;
+    background: linear-gradient(135deg, #1e3a5f 0%, #2c5282 100%);
+    border-radius: 2px;
+}
+
+/* -------------------------
+   Action Buttons (View)
+------------------------- */
+.table-section-btn {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+}
+
+.action-btn {
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    background: #ffffff;
+    transition: all 0.2s ease;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.action-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* View Button */
+.action-btn[title="View"] {
+    color: #1a237e;
+    border-color: #c7d2fe;
+}
+
+.action-btn[title="View"]:hover {
+    background: #eef2ff;
+    border-color: #1a237e;
+}
+
+/* View Order Button */
+.action-btn[title="View Order"] {
+    color: #1a237e;
+    border-color: #c7d2fe;
+}
+
+.action-btn[title="View Order"]:hover {
+    background: #eef2ff;
+    border-color: #1a237e;
+}
+
+/* -------------------------
+   Status Badges
+------------------------- */
+.badge {
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.375rem 0.75rem;
+    border-radius: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badge.bg-success {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;
+    color: #ffffff;
+    box-shadow: 0 2px 4px rgba(16, 185, 129, 0.3);
+}
+
+.badge.bg-danger {
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%) !important;
+    color: #ffffff;
+    box-shadow: 0 2px 4px rgba(239, 68, 68, 0.3);
+}
+
+.badge.bg-warning {
+    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%) !important;
+    color: #ffffff;
+    box-shadow: 0 2px 4px rgba(245, 158, 11, 0.3);
+}
+
+.badge.bg-secondary {
+    background: linear-gradient(135deg, #64748b 0%, #475569 100%) !important;
+    color: #ffffff;
+}
+
+/* -------------------------
+   Table Wrapper
+------------------------- */
+.table-wrapper {
+    margin-top: 1rem;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* -------------------------
+   Data Display Cells
+------------------------- */
+.order-customer-cell {
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.order-email-cell {
+    color: #64748b;
+    font-size: 0.875rem;
+}
+
+.order-items-cell {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.25rem 0.75rem;
+    background: #f1f5f9;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+/* -------------------------
+   Responsive Design
+------------------------- */
+@media (max-width: 768px) {
+    .admin-orders-container {
+        padding: 1rem;
+    }
+
+    .admin-orders-header {
+        gap: 1rem;
+        align-items: flex-start;
+    }
+
+    .admin-orders-card .card-body {
+        padding: 1rem;
+    }
+
+    .admin-orders-title {
+        font-size: 1.25rem;
+    }
+
+    .table-section-btn {
+        gap: 0.25rem;
+    }
+
+    .action-btn {
+        width: 30px;
+        height: 30px;
+    }
+
+    .action-btn svg {
+        width: 14px;
+        height: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .admin-orders-container {
+        padding: 0.75rem;
+    }
+
+    .admin-orders-header {
+        gap: 1rem;
+        align-items: flex-start;
+    }
+}
+
+/* -------------------------
+   Dark Mode Support
+------------------------- */
+[data-bs-theme="dark"] .admin-orders-container {
+    background: #0f172a;
+}
+
+[data-bs-theme="dark"] .admin-orders-card {
+    background: #1e293b;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+}
+
+[data-bs-theme="dark"] .admin-orders-card:hover {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.4);
+}
+
+[data-bs-theme="dark"] .admin-orders-header {
+    border-bottom-color: #334155;
+}
+
+[data-bs-theme="dark"] .admin-orders-title {
+    color: #f1f5f9;
+}
+
+[data-bs-theme="dark"] .action-btn {
+    background: #1e293b;
+    border-color: #334155;
+}
+
+[data-bs-theme="dark"] .action-btn[title="View"]:hover {
+    background: #1e293b;
+}
+
+[data-bs-theme="dark"] .action-btn[title="View Order"]:hover {
+    background: #1e293b;
+}
+
+[data-bs-theme="dark"] .order-customer-cell {
+    color: #f1f5f9;
+}
+
+[data-bs-theme="dark"] .order-items-cell {
+    background: #334155;
+    color: #cbd5e1;
+}
